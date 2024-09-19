@@ -1,0 +1,634 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Bebas Neue", sans-serif;
+    box-sizing: content-box;
+    
+}
+
+*::-webkit-scrollbar{
+  display: none;
+}
+
+
+
+
+
+body{
+    background: rgb(0, 0, 0);
+    color: rgb(255, 252, 238);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow-x: hidden;
+    width: 100dvw;
+   
+}
+
+.hero-container{
+    display: flex;
+    position: relative;
+    /* background: red; */
+    width: 100dvw;
+    height: 100dvh;
+    align-items: center;
+    justify-content: space-between;
+position: relative;
+    /* flex-direction: column; */
+}
+
+.hero-container span{
+    margin-left: 5rem;
+}
+
+.hero-container span p{
+    font-size: 3.5rem;
+    
+}
+
+.herotype{
+    font-size: 2.6rem;
+    color: rgb(0, 174, 255);
+}
+
+.bg-videocontainer{
+    width: 100dvw;
+    background: red;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+    margin-right: 12px;
+    border-top-left-radius: 50%;
+    filter: blur(2px) brightness(50%);
+    position: absolute;
+    top: 0;
+    left: 0;
+  
+    display: none;
+
+}
+
+
+.bg-videocontainer video{
+    width: 100%;
+    height: auto;
+    
+}
+
+.contact{
+    width: 180px;
+    display: flex;
+    position: relative;
+    height: 50px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid white;
+    transition: .2s ease;
+    
+}
+
+.contact:hover{
+  scale: .97;
+}
+.textexpo_con{
+    width: 100dvw;
+    height: 110dvh;
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    /* background: lightgreen; */
+    color: black;
+    overflow: hidden;
+    text-align: center;
+    color: aquamarine;
+    font-size: 6rem;
+    
+}
+
+.text-black{
+    color: aquamarine;
+}
+
+.tetholder{
+    
+    margin-top: 60px;
+    display: flex;
+    /* background: rgb(153, 92, 92); */
+    width: 100dvw;
+    flex-wrap: wrap;
+    font-size: .6rem;
+    overflow: hidden;
+    /* background: cyan; */
+    position: relative;
+    height: 100dvh;
+    align-items: center;
+    justify-content: center;
+
+    line-height: 50px;
+   
+    
+  }
+  
+
+
+  
+  .projects-container {
+    padding-bottom: 20px;
+    margin-bottom: 3rem;
+    width: 100dvw;
+    /* background: green; */
+   
+  
+
+  }
+
+  .projects-container h2{
+    font-size: 3rem;
+  }
+
+  .project-content{
+    display: flex;
+   /* background: green; */
+    
+  }
+  
+  .projects-title {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .project-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .project-image {
+    position: absolute;
+    bottom: 0;
+    left: 10%;
+    width: 80%;
+    /* transform: translate(50%,50%); */
+  }
+
+.project-content{
+  display: flex;
+  align-items: center;
+  
+}
+
+  .project-content span{
+    z-index: 1;
+    display: flex;
+    /* flex-direction: column; */
+    width: 100dvw;
+    /* background: lightcoral; */
+    height: 200px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    justify-content: space-around;
+    overflow: hidden;
+    background: rgb(0,0,0);
+background: linear-gradient(0deg, rgba(0,0,0,0.8883928571428571) 50%, rgba(0, 0, 0, 0) 100%);
+/* border-radius: 16px; */
+/* box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); */
+/* backdrop-filter: blur(.9px); */
+/* -webkit-backdrop-filter: blur(8.9px); */
+/* border: 1px solid rgba(0, 0, 0, 0.3); */
+  }
+
+  .awesome-slider-container {
+    height: 500px; /* Set your desired height */
+    background: transparent;
+    display: flex;
+    align-items: end;
+  }
+  
+  .awesome-slider .awssld__content {
+    height: 100%; /* Ensure the content fits the height of the container */
+    background: transparent;
+  }
+
+.skill-icon-wrapper{
+  gap: 2rem;
+  text-align: center;
+}
+
+  .skill-icon-wrapper h1,.skill-icon-wrapper h2{
+font-size: 3rem;
+  }
+  .skill-icon-maincontainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content:center;
+    gap: 2rem;
+    /* background: lightseagreen; */
+    flex: 1;
+  
+  }
+  
+  .skill-icon {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    /* Make sure the text shadow animation applies */
+    font-size: 14px;
+  }
+  
+  .skill-icon img {
+    width: 100%;
+    height: 100%;
+  }
+  
+  .skill-icon p {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    margin: 0;
+    padding: 5px;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+  }
+
+  .skill-icon-wrapper h2{
+    margin-top: 3rem;
+  }
+
+ 
+
+  .current{
+    /* margin-top: 3rem; */
+  }
+
+  .educon{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    height: 110dvh;
+
+  }
+
+  .educon span{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    justify-content: center;
+    /* align-items: center; */
+    /* text-align: left; */
+   
+    
+  }
+
+  .educon span p{
+    display: flex;
+    /* flex-direction: row; */
+    /* width: 100%; */
+    flex-wrap: nowrap;
+    font-size: 1.5rem;
+    margin-top: 2rem;
+    margin-left: 2rem;
+    
+    
+    
+  }
+
+  .educon span p i{
+    margin-left: 5px;
+    margin-right: 5px;
+    font-style: normal;
+    color: red;
+    
+  }
+
+  .educon span a{
+    /* width: 100%; */
+    height: 150px;
+    overflow: hidden;
+    display: flex;
+    position: relative;
+    align-items: center;
+    /* justify-content: center; */
+    font-size: 2.5rem;
+    text-decoration: none;
+    
+
+  }
+
+  .educon span a  img{
+    height: 90%;
+  }
+
+  .detailsholder{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    text-align: left;
+    width: 70%;
+    gap: 1rem;
+  }
+  .detailsholder h3{
+    font-size: 3rem;
+  }
+  .detailsholder p{
+    font-size: 1.2rem;
+  }
+
+  .project-content button{
+    height: 70px;
+    width: 70px;
+    border-radius: 50px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    font-size: 2rem;
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    transition: .2s ease-in-out;
+    margin-bottom: 10px;
+   
+  }
+
+  .project-content button:hover{
+    scale: .96;
+    color: darkcyan;
+  }
+
+  .buttonholder{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+   
+  }
+
+  .hypertext{
+    font-size: 3rem;
+  }
+
+  .activities_main_con{
+display: flex;
+position: relative;
+/* background: lemonchiffon; */
+height: max-content;
+width: 100dvw;
+overflow: hidden;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+gap: 1rem;
+
+  }
+  .act_cont1{
+    display: flex;
+    position: relative;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+
+  }
+
+
+  .act_cont1 p{
+    display: flex;
+    position: relative;
+    /* background: lawngreen; */
+    margin: 2rem;
+    font-size: 1.6rem;
+  }
+
+  .act_cont1 span{
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: space-around;
+
+  }
+  .act_vertical{
+display: flex;
+position: relative;
+width: 20%;
+height: auto;
+flex-direction: column;
+gap: 1rem;
+
+  }
+
+  
+
+  .act_vertical h3{
+    position: relative;
+    display: flex;
+    height:180px;
+    overflow: hidden;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-size: 4rem;
+    border:1px white solid;
+    border-radius: 15px;
+  }
+  .act_vertical img{
+    height: auto;
+    width: 100%;
+    border-radius: 15px;
+    border: .5px white solid;
+  }
+
+  .act_horizon{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+
+    width: 75%;
+    gap: 1rem;
+    flex-direction: column;
+
+    
+  }
+
+  .img_container {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .img_box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(12, 18, 22); /* Box color */
+    z-index: 2;
+    border-radius: 15px;
+    
+  }
+
+  .act_cont2 .act_horizon{
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    width: 100%;
+    font-size: 1rem;
+  }
+
+
+  .act_cont2 .act_horizon span {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background: lemonchiffon; */
+    gap: 1rem;
+
+  }
+
+  .act_cont2 .act_horizon span img{
+    width: 50%;
+    margin-left: 1rem;
+    min-width: 30%;
+    
+  }
+
+
+
+  .hacka img{
+    margin-right: 1rem;
+    
+  }
+  .act_cont2 .act_horizon span p{
+    font-size: 1.5rem;
+  }
+
+  .act_horizon img{
+    border-radius: 15px;
+    overflow: hidden;
+  }
+
+  .contact_main_container{
+    display: flex;
+    flex-direction: column;
+    height: 80dvh;
+    width: 100dvw;
+    position: relative;
+    align-items: center;
+    justify-content: space-around;
+    overflow: hidden;
+    background: rgb(45, 61, 70);
+  }
+
+  .icon_holder{
+    display: flex;
+    position: relative;
+    gap: 2rem;
+  }
+
+  .icon_holder img{
+    height: 3rem;
+
+  }
+
+  .hacka p{
+    margin-left: 2rem;    
+  }
+
+ 
+
+  .footer_con{
+    display: flex;
+    position: relative;
+    width: 100dvw;
+    justify-content: center;
+    align-items: center;
+    height: 20px;
+    
+  }
+
+  .footer_con span{
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+  }
+
+
+  .vortex{
+    position: absolute;
+    width: 100dvw;
+    top: 0;
+    left: 0;
+    height: 100dvh;
+  
+  }
+
+  .contact_main_container h2{
+font-size: 2rem;
+width: 100%;
+text-align: left;
+  }
+
+  .contact_main_container p{
+    font-size: 2rem;
+  }
+
+  .text_animat{
+font-size: 4rem;
+  }
+
+
+
+  .hackap a{
+    color: blue;
+  }
+  
+
+  @media only screen and (max-width: 600px) {
+    .hero-container{
+        width: 100dvw;
+    }
+
+    .hero-container span p{
+        font-size: .9rem;
+    }
+
+    .textexpo_con{
+        height: 90dvh;
+    }
+
+  
+
+    .project-image{
+      width: 100%;
+    display: flex;
+    height: auto;
+      left: 0;
+      top: 0;
+    }
+
+  }

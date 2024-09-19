@@ -1,0 +1,77 @@
+[
+
+{
+  "id": "4",
+  "name": "HTML",
+  "icon": "https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726545236/Portfolio/skill/65687_html_logo_html5_5_five_icon_dnzmns.png",
+  "effect": "glow"
+},
+
+    {
+      "id": "3",
+      "name": "CSS",
+      "icon": "https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726426140/Portfolio/skill/317756_badge_css_css3_achievement_award_icon_t9croe.png",
+      "effect": "glow"
+    },
+    {
+      "id": "2",
+      "name": "JavaScript",
+      "icon": "https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726426141/Portfolio/skill/4373213_js_logo_logos_icon_oqdlot.png",
+      "effect": "glow"
+    },
+    {
+      "id": "1",
+      "name": "React",
+      "icon": "https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726426141/Portfolio/skill/1174949_js_react_js_logo_react_react_native_icon_dajul7.png",
+      "effect": "spin"
+    },
+
+    {
+      "id": "7",
+      "name": "Firebase",
+      "icon": "https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726426140/Portfolio/skill/firebase_ui1uvk.png",
+      "effect": "glow"
+    },
+
+    {
+      "id": "5",
+      "name": "Node Js",
+      "icon": "https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726426139/Portfolio/skill/4375017_js_logo_node_icon_zcd78i.png",
+      "effect": "glow"
+    },
+    {
+      "id": "6",
+      "name": "Express",
+      "icon": "https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726426140/Portfolio/skill/express_rg7vd0.png",
+      "effect": "glow"
+    },
+    {
+      "id": "6",
+      "name": "Kali Linux",
+      "icon": "https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726546302/Portfolio/skill/kali-dragon-tm_z1p40e.png",
+      "effect": "glow"
+    },
+
+    {
+      "id": "9",
+      "name": "Blender",
+      "icon": "https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726426140/Portfolio/skill/blender_g2tdqh.png",
+      "effect": "glow"
+    },
+  
+    {
+      "id": "8",
+      "name": "Premeire Pro",
+      "icon": "https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726426139/Portfolio/skill/premiere-pro_uijzuu.png",
+      "effect": "glow"
+    },
+   
+    {
+      "id": "10",
+      "name": "Capcut",
+      "icon": "https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726545236/Portfolio/skill/1664284836cap-cut-logo-png_cvgfd2.png",
+      "effect": "glow"
+    }
+   
+  ]
+  
