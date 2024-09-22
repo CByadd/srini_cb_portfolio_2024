@@ -248,6 +248,10 @@ body {
   align-items: end;
 }
 
+.awesome-slider-container .renders{
+  height: 300px;
+}
+
 .awesome-slider .awssld__content {
   height: 100%; /* Ensure the content fits the height of the container */
   background: transparent;
@@ -678,6 +682,7 @@ body {
 .colourmaincontainer h1 {
   font-family: pfont;
   font-size: 3rem;
+  text-align: center;
 }
 
 .pricon {
@@ -869,8 +874,20 @@ body {
     margin-left: 0;
   }
 
+  .projects-container{
+    height: 80dvh;
+  }
+  .projects-title{
+    margin-bottom: 4rem;
+  }
+
   .awesome-slider-container {
     height: 500px;
+  }
+
+  .awesome-slider-containe-renders{
+    height: max-content;
+    
   }
 
   .detailsholder {

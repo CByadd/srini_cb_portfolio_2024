@@ -19,7 +19,7 @@ const Renders = () => {
   return (
     <div className="projects-container">
       <h2 className="projects-title">My Renders</h2>
-      <AwesomeSlider className="awesome-slider-container" style={{ backgroundColor: 'transparent' }}>
+      <AwesomeSlider className="awesome-slider-container-renders" style={{ backgroundColor: 'transparent' }}>
         {projects.map((project, index) => (
           <div key={index} className="project-card" style={{ backgroundColor: 'transparent' }}>
             <div className="project-content" style={{ backgroundColor: 'transparent' }}>
