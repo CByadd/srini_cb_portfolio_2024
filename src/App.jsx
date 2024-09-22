@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import Lenis from '@studio-freight/lenis';
 import './App.css';
 import Navbar from './components/navbar';
@@ -9,38 +9,51 @@ import Textexpo from './components/textexpo';
 import Footer from './layouts/footer';
 import ScrollAnimationComponent from './layouts/hello';
 import Line from './components/line';
+import Loader from './components/loader'; // Import the Loader
 
 function App() {
+  const [loading, setLoading] = useState(true);
+
   useEffect(() => {
     // Initialize Lenis with smooth scrolling
     const lenis = new Lenis({
       smooth: true,
-      lerp: 0.1,  // Smoother scroll (you can adjust this for the desired speed)
-      infinite: false, // Set true for infinite scrolling
+      lerp: 0.1,
+      infinite: false,
     });
 
-    // Animation loop to keep the scroll effect updated
     function raf(time) {
-      lenis.raf(time); // Updates the scroll position
-      requestAnimationFrame(raf); // Loop for continuous smooth scrolling
+      lenis.raf(time);
+      requestAnimationFrame(raf);
     }
 
     requestAnimationFrame(raf);
 
+    // Simulate loading of all components
+    const timeout = setTimeout(() => {
+      setLoading(false); // Set loading to false after loading is complete
+    }, 1000); // Adjust time based on your loading needs
+
     return () => {
-      lenis.destroy();  // Clean up Lenis when the component is unmounted
+      lenis.destroy();
+      clearTimeout(timeout); // Clean up timeout
     };
   }, []);
+
+  if (loading) {
+    return <Loader />; // Show loader while loading
+  }
 
   return (
     <>
       <div>
+        
         {/* Navbar and sections */}
         {/* <Navbar /> */}
         {/* <ScrollAnimationComponent/> */}
         <Hero />
         <Textexpo />
-        <Line/>
+        <Line />
         <Content />
         <Contact />
         {/* <Footer/> */}

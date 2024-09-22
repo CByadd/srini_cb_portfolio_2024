@@ -6,6 +6,7 @@ import Renders from "../layouts/renders.jsx";
 import Videoren from "../layouts/viderens.jsx";
 import Activities from "../layouts/activities.jsx";
 import Line from "./line.jsx";
+import Colour from "../layouts/colour.jsx";
 
 const Content = () => {
   return (
@@ -15,6 +16,7 @@ const Content = () => {
       <Projects />
       <Renders/>
       <Videoren/>
+      <Colour/>
       <Line/>
       <Activities/>
     </div>

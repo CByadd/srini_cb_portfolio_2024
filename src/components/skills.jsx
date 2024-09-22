@@ -79,14 +79,16 @@ const Skills = () => {
     // Apply GSAP animations to the education section
     eduRefs.current.forEach((edu) => {
       if (edu) {
-        gsap.fromTo(edu, { opacity: 0, y: 100 }, {
+        gsap.fromTo(edu, { opacity: 0, y: 50 }, {
           opacity: 1,
           y: 0,
           duration: 1,
+             ease:"power2.inOut",
           scrollTrigger: {
             trigger: edu,
             start: 'top 50%',
-            toggleActions: 'play none none none',
+         
+            toggleActions: 'play',
           }
         });
       }
