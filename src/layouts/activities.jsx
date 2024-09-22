@@ -31,7 +31,7 @@ const Activities = () => {
           ease: 'power2.out',
           scrollTrigger: {
             trigger: img,
-            start: 'top 80%',
+            start: 'top 50%',
             toggleActions: 'play none none reverse',
           },
         }
@@ -47,7 +47,7 @@ const Activities = () => {
           delay: 0.5, // Delay for smooth entrance after box slides out
           scrollTrigger: {
             trigger: img,
-            start: 'top 80%',
+            start: 'top 50%',
             toggleActions: 'play none none reverse',
           },
         }
@@ -70,7 +70,7 @@ const Activities = () => {
               ease: 'power2.out',
               scrollTrigger: {
                 trigger: text,
-                start: 'top 60%',
+                start: 'top 50%',
                 toggleActions: 'play none none reverse',
               },
             }
@@ -87,7 +87,7 @@ const Activities = () => {
               ease: 'power2.out',
               scrollTrigger: {
                 trigger: image,
-                start: 'top 60%',
+                start: 'top 50%',
                 toggleActions: 'play none none reverse',
               },
             }
@@ -106,7 +106,7 @@ const Activities = () => {
         ease: 'power2.out',
         scrollTrigger: {
           trigger: actCont1PRef.current,
-          start: 'top 80%',
+          start: 'top 50%',
           toggleActions: 'play none none reverse',
         },
       }

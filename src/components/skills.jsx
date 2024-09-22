@@ -53,7 +53,7 @@ const Skills = () => {
         stagger: 0.2,  // Creates the wave effect by staggering each element
         scrollTrigger: {
           trigger: '.skill-icon-maincontainer',
-          start: 'top 80%',
+          start: 'top 50%',
           toggleActions: 'play none none none',
         }
       }
@@ -69,8 +69,9 @@ const Skills = () => {
         stagger: 0.2,  // Wave effect for currently learning section
         scrollTrigger: {
           trigger: '.skill-icon-maincontainer.current',
-          start: 'top 80%',
+          start: 'top 50%',
           toggleActions: 'play none none none',
+          markers:true
         }
       }
     );
@@ -84,7 +85,7 @@ const Skills = () => {
           duration: 1,
           scrollTrigger: {
             trigger: edu,
-            start: 'top 80%',
+            start: 'top 50%',
             toggleActions: 'play none none none',
           }
         });
