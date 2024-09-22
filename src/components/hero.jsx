@@ -5,6 +5,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import HyperText from "@/components/magicui/hyper-text";
 import { BackgroundBeams } from "./ui/background-beams";
 
+
 gsap.registerPlugin(ScrollTrigger);
 
 const Hero = () => {

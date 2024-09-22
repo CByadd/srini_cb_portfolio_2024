@@ -3,18 +3,19 @@
 
 @font-face {
   font-family: pfont;
-  src: url(./styles/fonts/Kau.ttf
+  src: url(https://res.cloudinary.com/dvmuf6jfj/raw/upload/v1727017934/Portfolio/KaushanScript-Regular_dv7jco.ttf
   );
+  
 }
 
 @font-face {
   font-family: sfont;
-  src: url(./styles/fonts/Trap.otf
+  src: url(https://res.cloudinary.com/dvmuf6jfj/raw/upload/v1727017933/Portfolio/Trap_pp1ogc.otf
   );
 }
 @font-face {
   font-family: xfont;
-  src: url(./styles/fonts/lucy.ttf
+  src: url(https://res.cloudinary.com/dvmuf6jfj/raw/upload/v1727017961/Portfolio/Lucy_d7xk6m.ttf
   );
 }
 
@@ -76,7 +77,7 @@ position: relative;
 .herotype{
     font-size: 2.6rem;
     font-family: pfont;
-    color: rgb(0, 174, 255);
+    color: rgb(255, 0, 0);
     gap: 0;
 }
 
@@ -733,8 +734,10 @@ animation: textShine 15s ease-in-out infinite alternate;
       height: 100dvh;
       position: absolute;
       top: 0;
-      z-index: -3;
-      filter: contrast(800%);
+      z-index: 0;
+      filter: brightness(800%) saturate(300%) contrast(500%);
+
+     
       /* background: red; */
     }
     
