@@ -1,10 +1,27 @@
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
 
 
+@font-face {
+  font-family: pfont;
+  src: url(./styles/fonts/Kau.ttf
+  );
+}
+
+@font-face {
+  font-family: sfont;
+  src: url(./styles/fonts/Trap.otf
+  );
+}
+@font-face {
+  font-family: xfont;
+  src: url(./styles/fonts/lucy.ttf
+  );
+}
+
 *{
     margin: 0;
     padding: 0;
-    font-family: "Bebas Neue", sans-serif;
+    font-family: sfont;
     box-sizing: content-box;
     
 }
@@ -30,6 +47,8 @@ body{
    
 }
 
+
+
 .hero-container{
     display: flex;
     position: relative;
@@ -45,16 +64,20 @@ position: relative;
 
 .hero-container span{
     margin-left: 5rem;
+    
 }
 
 .hero-container span p{
     font-size: 3.5rem;
+    font-family: pfont;
     
 }
 
 .herotype{
     font-size: 2.6rem;
+    font-family: pfont;
     color: rgb(0, 174, 255);
+    gap: 0;
 }
 
 .heroimg{
@@ -101,6 +124,8 @@ position: relative;
     outline: none;
     border: 1px solid white;
     transition: .2s ease;
+    font-family: pfont;
+    margin-top: 1rem;
     
 }
 
@@ -113,7 +138,7 @@ position: relative;
     display: flex;
     position: relative;
     justify-content: center;
-    align-items: center;
+    align-items: flex-end;
     /* background: lightgreen; */
     color: black;
     overflow: hidden;
@@ -121,7 +146,14 @@ position: relative;
     color: aquamarine;
     font-size: 6rem;
     
+    
 }
+
+.textexpo_con span{
+  /* background: red; */
+  margin-top: 1rem;
+}
+
 
 .text-black{
     color: aquamarine;
@@ -173,6 +205,7 @@ position: relative;
   .projects-title {
     text-align: center;
     margin-bottom: 20px;
+    font-family: pfont;
   }
   
   .project-card {
@@ -245,6 +278,8 @@ background: linear-gradient(0deg, rgba(0,0,0,0.8883928571428571) 50%, rgba(0, 0,
 
   .skill-icon-wrapper h1,.skill-icon-wrapper h2{
 font-size: 3rem;
+font-family: pfont;
+margin-bottom: .7rem;
   }
   .skill-icon-maincontainer {
     display: flex;
@@ -400,11 +435,13 @@ font-size: 3rem;
     display: flex;
     justify-content: center;
     align-items: end;
+    
    
   }
 
   .hypertext{
     font-size: 3rem;
+    font-family: pfont;
   }
 
   .activities_main_con{
@@ -462,12 +499,12 @@ overflow: hidden;
   .act_vertical h3{
     position: relative;
     display: flex;
-    height:180px;
+    height:100px;
     overflow: hidden;
     text-align: center;
     justify-content: center;
     align-items: center;
-    font-size: 4rem;
+    font-size: 2.5rem;
     border:1px white solid;
     border-radius: 15px;
   }
@@ -557,8 +594,11 @@ overflow: hidden;
     align-items: center;
     justify-content: space-around;
     overflow: hidden;
-    background: rgb(45, 61, 70);
+    /* background: rgb(45, 61, 70); */
+    font-family: pfont;
   }
+
+ 
 
   .icon_holder{
     display: flex;
@@ -611,15 +651,54 @@ overflow: hidden;
 font-size: 2rem;
 width: 100%;
 text-align: left;
+
   }
 
   .contact_main_container p{
-    font-size: 2rem;
+    font-size: 2.7rem;
+    font-family: pfont;
+    text-transform: uppercase;
   }
 
   .text_animat{
-font-size: 4rem;
+font-size: 5rem;
+font-family: xfont;
+background: linear-gradient(
+  to left,
+  #7953cd 0%,
+  #8d4cd3 7%,
+  #a346da 13%,
+  #b941e0 20%,
+  #c73bf2 27%,
+  #d000fa 33%,
+  #ab10d8 40%,
+  #8327b7 47%,
+  #4b3695 53%,
+  #093eaf 60%,
+  #0a49d2 67%,
+  #0a53f5 73%,
+  #b60b0b 80%,
+  #d51408 87%,
+  #f21e04 93%
+);
+-webkit-background-clip: text;
+background-clip: text;
+-webkit-text-fill-color: transparent;
+text-fill-color: transparent;
+background-size: 500% auto;
+animation: textShine 15s ease-in-out infinite alternate;
+
   }
+
+
+  @keyframes textShine {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}
 
 
 
@@ -628,7 +707,37 @@ font-size: 4rem;
   }
   
 
-  @media only screen and (max-width: 600px) {
+  .lineclass{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100dvw;
+    /* background: red; */
+    height: 20dvh;
+  }
+
+  .lineclass span{
+    height: 2px;
+    width: 90%;
+    background: rgb(255, 255, 255);
+    border-radius: 2rem;
+  }
+
+  .textexpo_con span{
+    font-size: 3rem;
+  }
+
+  @media only screen and (max-width: 750px) {
+    .bbhero {
+      width: 100dvw;
+      height: 100dvh;
+      position: absolute;
+      top: 0;
+      z-index: -3;
+      filter: contrast(800%);
+      /* background: red; */
+    }
+    
     .hero-container{
         width: 100dvw;
         overflow: hidden;
@@ -636,7 +745,7 @@ font-size: 4rem;
     }
 
     .hero-container span p{
-        font-size: .9rem;
+        font-size:1.7rem;
     }
 
     .hero-container span h1{
@@ -648,9 +757,11 @@ font-size: 4rem;
     }
 
     .textexpo_con{
-        height: 90dvh;
+        height: 100dvh;
     }
-
+.textexpo_con span{
+  font-size: 2rem;
+}
   
 
     .project-image{
@@ -660,5 +771,150 @@ font-size: 4rem;
       left: 0;
       top: 0;
     }
+
+    .act_cont1{
+      /* background: red; */
+    }
+
+    .act_cont1 span{
+      /* background: lightpink; */
+      display: flex;
+      flex-direction: column;
+    }
+
+    .act_vertical{
+      width: 100%;
+      justify-content: center;
+      align-items: center;
+
+    }
+
+    .act_vertical h3{
+      width: 90%;
+      height: 120px;
+    }
+
+    .act_vertical .img_container{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 2rem;
+    }
+
+    .act_vertical img{
+      width: 80%;
+    }
+
+    .act_horizon{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      /* text-align: center; */
+      /* background: lightcoral; */
+      width: 90%;
+      
+    }
+
+    .act_cont2 .act_horizon span{
+flex-direction: column;
+align-items: center;
+justify-items: center;
+/* background: rgb(175, 60, 60); */
+width: 90%;
+/* margin-top: 1rem; */
+
+    }
+
+    .act_cont2 .act_horizon span img{
+      width: 90%;
+    }
+
+    .act_cont2 .act_horizon span p{
+      width: 90%;
+    }
+
+    .act_cont2 .act_horizon span:nth-child(2){
+      
+      flex-direction: column-reverse;
+    }
+    .hacka p{
+      margin-left: 0;
+    }
+
+    .skill-icon-wrapper h1,.skill-icon-wrapper h2{
+      margin-bottom: 2rem;
+    }
+
+    .skill-icon img{
+
+      width: 70px;
+      height: 70px;
+
+    }
+
+    .educon{
+     height:90dvh;
+     /* margin-top: 1rem; */
+    }
+
+    .educon span{
+      text-align: center;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .educon span a{
+      font-size: 1rem;
+      text-align: left;
+      width: 90%;
+    }
+
+    .educon span p{
+      margin-left: 0;
+      width: 90%;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+    }
+
+    .educon span i{
+      margin-left: 0;
+    }
+
+    .awesome-slider-container{
+      height: 500px;
+    }
+
+    .detailsholder{
+      height: max-content;
+    }
+
+    .detailsholder h3{
+      font-size: 2rem;
+    }
+
+    .detailsholder p{
+      font-size: .9rem;
+      overflow: hidden;
+      height: 130px;
+      /* background: cyan; */
+    }
+
+    .hacka p a{
+      color: white;
+    }
+
+    .contact_main_container{
+      height: 100dvh;
+    }
+.contact_main_container p{
+  font-size: 1.9rem;
+  text-align: center;
+  width: 90%;
+}
+
 
   }

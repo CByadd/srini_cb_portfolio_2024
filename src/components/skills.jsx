@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import Line from './line';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -117,7 +118,10 @@ const Skills = () => {
             <img src={learning.icon} alt={learning.name} />
           </div>
         ))}
+
       </div>
+
+      <Line/>
 
       <div className="educon">
         <span ref={el => eduRefs.current[0] = el}>

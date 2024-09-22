@@ -8,6 +8,7 @@ import Content from './components/content';
 import Textexpo from './components/textexpo';
 import Footer from './layouts/footer';
 import ScrollAnimationComponent from './layouts/hello';
+import Line from './components/line';
 
 function App() {
   useEffect(() => {
@@ -39,6 +40,7 @@ function App() {
         {/* <ScrollAnimationComponent/> */}
         <Hero />
         <Textexpo />
+        <Line/>
         <Content />
         <Contact />
         {/* <Footer/> */}

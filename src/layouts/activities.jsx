@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import Line from '../components/line';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -144,6 +145,7 @@ const Activities = () => {
           I am proud to mention that my software has been adopted by Holy Cross Matriculation School to facilitate objective testing for 11th and 12th grade students, beginning in 2023 - present.
         </p>
       </div>
+      <Line/>
       <div className="act_cont2">
         <div className="act_horizon">
           <span ref={(el) => (actCont2Refs.current[0] = el)}>

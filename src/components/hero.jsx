@@ -16,6 +16,8 @@ const Hero = () => {
     delaySpeed: 1000,
   });
 
+  
+
   const heroRef = useRef(null);
 
   useEffect(() => {
@@ -40,12 +42,14 @@ const Hero = () => {
 
   return (
     <div className="hero-container">
+      <BackgroundBeams className='bbhero'/>
       <span ref={heroRef}>
         <p>Hello!</p>
         <p>My name is</p>
         <HyperText
           className="text-2xl font-bold text-black dark:text-white hypertext"
           text="Srinivash R.T"
+          duration={1}
         />
         <p className="herotype">
           {text}
@@ -56,7 +60,7 @@ const Hero = () => {
         </button>
       </span>
       <img  className='heroimg' src="https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726769514/Portfolio/hero-img.5463425d5b5b08b6dffc266bbd805012_1_ik55cl.png" alt="img" />
-      <BackgroundBeams />
+      
     </div>
   );
 };

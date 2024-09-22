@@ -16,11 +16,13 @@ const Textexpo = () => {
       >
         </Vortex>
     </div>
-     
-      <TextReveal 
+    <span>
+       
+    <TextReveal 
         text="I am a Passionate Web Developer, 3D Modeler, 3D Animator from Salem, Tamil Nadu, India. I take responsibility for crafting good user-friendly web applications and software."
         className="textre"
       />
+    </span>
       
     </div>
   );

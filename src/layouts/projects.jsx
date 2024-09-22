@@ -29,8 +29,8 @@ const Projects = () => {
       });
 
     gsap.fromTo('.awesome-slider-container', 
-      { opacity: 0, x: 150 }, 
-      { opacity: 1, x: 0, duration: 1.5, scrollTrigger: {
+      { opacity: 0, y: 150 }, 
+      { opacity: 1, y: 0, duration: 1.5, scrollTrigger: {
           trigger: '.projects-title',
           start: 'top 80%',
           end: 'top 60%',
