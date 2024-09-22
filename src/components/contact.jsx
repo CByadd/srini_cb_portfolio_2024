@@ -106,7 +106,7 @@ const Contact = () => {
           <img src="https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726646284/Portfolio/Contact/whatsapp_1_gh08ur.png" alt="WhatsApp" />
         </button>
       </div>
-      <span className='text_animat' ref={textAnimatRef}>
+      <span className='text_animat' >
         Srinivash
       </span>
 

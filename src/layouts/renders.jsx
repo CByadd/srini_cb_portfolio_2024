@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import AwesomeSlider from 'react-awesome-slider';
 import 'react-awesome-slider/dist/styles.css';
+import projectData from './../json/renders.json';
 import { FaLink } from "react-icons/fa";
 
 const Renders = () => {
@@ -9,10 +10,7 @@ const Renders = () => {
     const [projects, setProjects] = useState([]);
 
   useEffect(() => {
-    fetch('/renders.json')
-      .then(response => response.json())
-      .then(data => setProjects(data))
-      .catch(error => console.error('Error loading the projects data:', error));
+    setProjects(projectData);
   }, []);
 
   

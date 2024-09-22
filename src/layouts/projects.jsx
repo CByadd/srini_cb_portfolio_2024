@@ -4,6 +4,7 @@ import 'react-awesome-slider/dist/styles.css';
 import { FaLink } from "react-icons/fa";
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import projectData from './../json/project.json';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -12,10 +13,7 @@ const Projects = () => {
   const containerRef = useRef(null);
 
   useEffect(() => {
-    fetch('/project.json')
-      .then(response => response.json())
-      .then(data => setProjects(data))
-      .catch(error => console.error('Error loading the projects data:', error));
+    setProjects(projectData);
 
     // GSAP Animations
     gsap.fromTo('.projects-title', 
@@ -53,7 +51,7 @@ const Projects = () => {
                   <p>{project.details}</p>
                 </div>
                 <div className='buttonholder'>
-                  <button><FaLink /></button>
+                  <a href={project.link}><button><FaLink /></button></a>
                 </div>
               </span>
             </div>

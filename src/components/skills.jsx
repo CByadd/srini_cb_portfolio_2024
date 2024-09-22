@@ -2,29 +2,18 @@ import React, { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Line from './line';
+import skillData from './../json/skills.json';
+import learningData from './../json/currentlylearning.json'; // Assuming you have this file
 
 gsap.registerPlugin(ScrollTrigger);
 
 const Skills = () => {
-  const [skills, setSkills] = useState([]);
-  const [currentlyLearning, setCurrentlyLearning] = useState([]);
+  const [skills, setSkills] = useState(skillData); // Set initial data from JSON
+  const [currentlyLearning, setCurrentlyLearning] = useState(learningData); // Set initial data from JSON
   const skillRefs = useRef([]);
   const learningRefs = useRef([]);
   const eduRefs = useRef([]);
   const headerRefs = useRef([]);
-
-  useEffect(() => {
-    // Fetch both skills and currently learning data in parallel
-    Promise.all([
-      fetch('/skills.json').then(response => response.json()),
-      fetch('/currentlylearning.json').then(response => response.json())
-    ])
-    .then(([skillsData, learningData]) => {
-      setSkills(skillsData);
-      setCurrentlyLearning(learningData);
-    })
-    .catch(error => console.error('Error loading data:', error));
-  }, []);
 
   useEffect(() => {
     // Animate headers (h1, h2)
@@ -50,7 +39,7 @@ const Skills = () => {
         opacity: 1,
         y: 0,
         duration: 0.8,
-        stagger: 0.2,  // Creates the wave effect by staggering each element
+        stagger: 0.2,
         scrollTrigger: {
           trigger: '.skill-icon-maincontainer',
           start: 'top 50%',
@@ -59,19 +48,18 @@ const Skills = () => {
       }
     );
 
-    // Apply GSAP animations to the currently learning section with a wave effect
+    // Apply GSAP animations to the currently learning section
     gsap.fromTo(learningRefs.current, 
       { opacity: 0, y: 50 }, 
       {
         opacity: 1,
         y: 0,
         duration: 0.8,
-        stagger: 0.2,  // Wave effect for currently learning section
+        stagger: 0.2,
         scrollTrigger: {
           trigger: '.skill-icon-maincontainer.current',
           start: 'top 50%',
-          toggleActions: 'play none none none',
-          markers:true
+          toggleActions: 'play none none none'
         }
       }
     );
@@ -83,11 +71,10 @@ const Skills = () => {
           opacity: 1,
           y: 0,
           duration: 1,
-             ease:"power2.inOut",
+          ease: "power2.inOut",
           scrollTrigger: {
             trigger: edu,
             start: 'top 50%',
-         
             toggleActions: 'play',
           }
         });
@@ -121,10 +108,9 @@ const Skills = () => {
             <img src={learning.icon} alt={learning.name} />
           </div>
         ))}
-
       </div>
 
-      <Line/>
+      <Line />
 
       <div className="educon">
         <span ref={el => eduRefs.current[0] = el}>
@@ -132,7 +118,7 @@ const Skills = () => {
           <p>Currently Studying <i>B.E CSE 1st Year</i> at </p>
           <a href='https://dgct.ac.in/'>
             <img src="https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726546832/Portfolio/dgct-logo-3_dcstib.png" alt="img" />
-            Dhirajlal Gandhi College of Technology
+           DHIRAJLAL GANDHI COLLEGE OF TECHNOLOGY
           </a>
         </span>
         <span ref={el => eduRefs.current[1] = el}>
