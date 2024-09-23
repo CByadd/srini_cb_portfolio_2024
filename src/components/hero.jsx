@@ -56,9 +56,9 @@ const Hero = () => {
           {text}
           <Cursor cursorStyle="|" />
         </p>
-        <button className="contact">
+        {/* <button className="contact">
           Let's Talk
-        </button>
+        </button> */}
       </span>
       <img  className='heroimg' src="https://res.cloudinary.com/dvmuf6jfj/image/upload/v1726769514/Portfolio/hero-img.5463425d5b5b08b6dffc266bbd805012_1_ik55cl.png" alt="img" />
       

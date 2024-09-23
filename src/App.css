@@ -740,8 +740,14 @@ body {
     margin-bottom: 2rem;
   }
 
+  .hero-container span{
+    margin-left: 1rem;
+  }
+
   .hero-container span p {
-    font-size: 1.7rem;
+    font-size: 1.5rem;
+    /* background: #093eaf; */
+    margin-left: 0;
   }
 
   .hero-container span h1 {
