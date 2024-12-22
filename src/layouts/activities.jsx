@@ -142,7 +142,7 @@ const Activities = () => {
           </div>
         </span>
         <p ref={actCont1PRef}>
-          I am proud to mention that my software has been adopted by Holy Cross Matriculation School to facilitate objective testing for 11th and 12th grade students, beginning in 2023 - present.
+          I am proud to mention that my software has been used by Holy Cross Matriculation School to facilitate objective testing for 11th and 12th grade students.
         </p>
       </div>
       <Line/>
