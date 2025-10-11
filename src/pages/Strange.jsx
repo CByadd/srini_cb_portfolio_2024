@@ -17,7 +17,7 @@ const Strange = () => {
         <button className="mb-8 w-full sm:w-auto px-8 py-3 bg-white/30 text-white font-semibold rounded-full backdrop-blur-md border border-white/40 hover:bg-white/50 transition-all">
           Explore More
         </button> */}
-
+<h1>Padivuden Kilithu vidavum</h1>
         <div className="text-left gap-5  space-y-4 text-white/90 text-sm sm:text-base leading-relaxed">
           <p className="mt-2">Hey, nee en ippadi panra... onna sweet thoughts kudukara, illana mood off panra, illa na romba feel panna vekura.</p>
           <p>Nee dha panen sonna, na enna solla poren. Ne en mella duster thooki poota kooda, na happy ya dha irupen.</p>
@@ -47,7 +47,7 @@ const Strange = () => {
           <p>I love talking and messing with you, getting annoyed and pranked by you.</p>
 <p>You are my Literally Fav Notification</p>
           <p>
-            You think I don’t like? I accidentally opened and entered the link with the answer you sent — before you deleted it.
+            You think I don’t like? I accidentally opened the link — before you deleted it.
           </p>
           <p>
             Infact, na Coimbatore la 2 days padula vantha de — unnai yum miss panen oru reason dha.
