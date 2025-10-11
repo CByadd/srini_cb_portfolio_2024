@@ -45,6 +45,7 @@ const Strange = () => {
           </div>
 
           <p>I love talking and messing with you, getting annoyed and pranked by you.</p>
+<p>You are my Literally Fav Notification</p>
           <p>
             You think I don’t like? I accidentally opened and entered the link with the answer you sent — before you deleted it.
           </p>
@@ -65,7 +66,7 @@ const Strange = () => {
             I feel very bad. I thought of telling you this in real, but I’d definitely cry — I hurted you so much.
           </p>
           <p>
-            Ipa puriyudhu — I’m not good with girls’ understanding. Na unnai en block panren sonna ippadi paithiyama dha
+            Ipa puriyudhaa — I’m not good with girls’ understanding. Na unnai en block panren sonna ippadi paithiya karathana
             pannuven. Adhu edhuku ne on mind eduthukunom dha. Please don’t say you’re bothering me — I freaking loved
             getting bothered by the Kitty Catt.
           </p>
@@ -82,7 +83,7 @@ const Strange = () => {
             I don’t know if you read it fully, heard the audio, watched the animation or not... or just skipped it.
           </p>
           <p>
-            I’m so sorry. Let’s be strangers again — that only will be good for you.
+            I’m so sorry. Let’s be strangers again — that only will be good for you.Indeed you are my favorite dont you think i will feel so badly to say to you for being stranger again?but there are reasons to that so only, Please You are perfect✨️🪐
           </p>
 
           <p>Idhu actually en Portfolio Visiting card,nigth vera card ready pana mudila so only i redirect my portfolio</p>
