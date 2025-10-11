@@ -29,7 +29,7 @@ const Strange = () => {
           </p>
           <p className="pt-10">En place la kai vekura alavuku inga evanai summa vitra matten.</p>
          
-          <p>Aduve ne na. I don’t care, because you are my mam. I love messing with you and getting messed by you.</p>
+          <p>Aduve ne na. I don’t care, because you are my mam. I 🖤 messing with you and getting messed by you.</p>
           <p>
             Nee dha panen therijinchunda, I would be freaking happy. Tharanish apa ve sona “Sanaa dha pani irupanga nu”
             — na dha avaluku avalu dhairiyum la illa nu vitten. My bad, I forgot how strong my mam is.
