@@ -19,7 +19,7 @@ const Strange = () => {
         </button> */}
 <h1>Padivuden Kilithu vidavum</h1>
         <div className="text-left gap-5  space-y-4 text-white/90 text-sm sm:text-base leading-relaxed">
-          <p className="mt-2">Hey, nee en ippadi panra... onna sweet thoughts kudukara, illana mood off panra, illa na romba feel panna vekura.</p>
+          <p className="mt-2">Hey, nee en ippadi panra... onnu sweet thoughts kudukara, illana mood off panra, illa na romba feel panna vekura.</p>
           <p>Nee dha panen sonna, na enna solla poren. Ne en mella duster thooki poota kooda, na happy ya dha irupen.</p>
           <p>Ennaku eppadi theriyum ne dha panenu? Anga edhavathu clue vechiya illa WhatsApp la hint kooditiya?</p>
            <p>Sarani nikum moni kum theriuna Enna ku eppadi therium,seeni apa ve sarani kitta kekuran da iru da nu sonna na nandha periya dash mari pesiten</p>
