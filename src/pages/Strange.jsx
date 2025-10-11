@@ -44,7 +44,7 @@ const Strange = () => {
             />
           </div>
 
-          <p>I love talking and messing with you, getting annoyed and pranked by you.</p>
+          <p>I like so much talking and messing with you, getting annoyed and pranked by you.</p>
 <p>You are my Literally Fav Notification</p>
           <p>
             You think I don’t like? I accidentally opened the link — before you deleted it.
@@ -66,13 +66,13 @@ const Strange = () => {
             I feel very bad. I thought of telling you this in real, but I’d definitely cry — I hurted you so much.
           </p>
           <p>
-            Ipa puriyudhaa — I’m not good with girls’ understanding. Na unnai en block panren sonna ippadi paithiya karathanama
+            Ipa puriyudhaa — I’m not good with girls’ understanding. Na unnai en block pana solren na i am ippadi paithiya karathanama
             pannuven dha. Adhu edhuku ne un mind la eduthukunom dha. Please don’t say you’re bothering me — I freaking loved
             getting bothered by the Kitty Catt.
           </p>
           <p>But... en kitta pesa ma irukaradhu dha unnakku nalladhu nu solren. Please.</p>
           <p>
-            I feel so bad — night full regret pana vechutala. Yea, I deserve it. After some time, give me a chance to
+            I feel so bad — night full regret pana vechutala.i should not switched off the mobile,I should have picked the call .Yea, I deserve it. After some time, give me a chance to
             take you out for an ice cream or anything. Appadi nalum adhu make up aagaadhuu,it will not 😔
           </p>
           <p>
