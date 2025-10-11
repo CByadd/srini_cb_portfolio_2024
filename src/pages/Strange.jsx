@@ -22,14 +22,14 @@ const Strange = () => {
           <p className="mt-2">Hey, nee en ippadi panra... onna sweet thoughts kudukara, illana mood off panra, illa na romba feel panna vekura.</p>
           <p>Nee dha panen sonna, na enna solla poren. Ne en mella duster thooki poota kooda, na happy ya dha irupen.</p>
           <p>Ennaku eppadi theriyum ne dha panenu? Anga edhavathu clue vechiya illa WhatsApp la hint kooditiya?</p>
-           <p>Sarani nikum moni theriuna Enna ku eppadi therium,seeni apa ve sarani kitta kekuran da iru da nu sonna na nandha periya dash mari pesiten</p>
+           <p>Sarani nikum moni kum theriuna Enna ku eppadi therium,seeni apa ve sarani kitta kekuran da iru da nu sonna na nandha periya dash mari pesiten</p>
           <p>
-            First year la ye intha back benchers pani en bag thookithu evlo kitta play pananga, aprm Sivaperumal
+            First year la ye intha mari back benchers en bag thookithu perchana panaaga, aprm Sivaperumal
             vanthu silla panchayat achu — adhunala dha.
           </p>
           <p className="pt-10">En place la kai vekura alavuku inga evanai summa vitra matten.</p>
          
-          <p>Ade ne na. I don’t care, because you are my mam. I love messing with you and getting messed by you.</p>
+          <p>Aduve ne na. I don’t care, because you are my mam. I love messing with you and getting messed by you.</p>
           <p>
             Nee dha panen therijinchunda, I would be freaking happy. Tharanish apa ve sona “Sanaa dha pani irupanga nu”
             — na dha avaluku avalu dhairiyum la illa nu vitten. My bad, I forgot how strong my mam is.
@@ -54,7 +54,7 @@ const Strange = () => {
           </p>
           <p>
             Na en kadhupu ana, I thought... indeed you were in whole lunch break, you didn’t even care to see what
-            happened in my place — I thought it was boys.
+            happened in my place — I thought it was boys.and thougth you were just asking out of the bloom for formality that mam asked for semniar for duster 
           </p>
           <p>
             Nee dha panu therijinchunda, na really solren — I would have just been a happy little dog for missing you.
@@ -66,14 +66,14 @@ const Strange = () => {
             I feel very bad. I thought of telling you this in real, but I’d definitely cry — I hurted you so much.
           </p>
           <p>
-            Ipa puriyudhaa — I’m not good with girls’ understanding. Na unnai en block panren sonna ippadi paithiya karathana
-            pannuven. Adhu edhuku ne on mind eduthukunom dha. Please don’t say you’re bothering me — I freaking loved
+            Ipa puriyudhaa — I’m not good with girls’ understanding. Na unnai en block panren sonna ippadi paithiya karathanama
+            pannuven dha. Adhu edhuku ne un mind la eduthukunom dha. Please don’t say you’re bothering me — I freaking loved
             getting bothered by the Kitty Catt.
           </p>
           <p>But... en kitta pesa ma irukaradhu dha unnakku nalladhu nu solren. Please.</p>
           <p>
             I feel so bad — night full regret pana vechutala. Yea, I deserve it. After some time, give me a chance to
-            take you out for an ice cream or anything. Appadi nalum adhu make up aagum 😔
+            take you out for an ice cream or anything. Appadi nalum adhu make up aagaadhuu,it will not 😔
           </p>
           <p>
             I’m so sorry. Please don’t feel bad. But un birthday ku sonnadha ipa la irunda implement panalam nu — atleast
