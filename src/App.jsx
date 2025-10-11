@@ -10,6 +10,7 @@ import Footer from './layouts/footer';
 import ScrollAnimationComponent from './layouts/hello';
 import Line from './components/line';
 import Loader from './components/loader'; // Import the Loader
+import Strange from './pages/Strange';
 
 function App() {
   const [loading, setLoading] = useState(true);
@@ -51,12 +52,13 @@ function App() {
         {/* Navbar and sections */}
         {/* <Navbar /> */}
         {/* <ScrollAnimationComponent/> */}
-        <Hero />
+        {/* <Hero />
         <Textexpo />
         <Line />
         <Content />
-        <Contact />
+        <Contact /> */}
         {/* <Footer/> */}
+        <Strange/>
       </div>
     </>
   );
