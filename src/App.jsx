@@ -50,15 +50,15 @@ function App() {
       <div>
         
         {/* Navbar and sections */}
-        {/* <Navbar /> */}
-        {/* <ScrollAnimationComponent/> */}
-        {/* <Hero />
+        <Navbar /> 
+         <ScrollAnimationComponent/> 
+         <Hero />
         <Textexpo />
         <Line />
         <Content />
-        <Contact /> */}
-        {/* <Footer/> */}
-        <Strange/>
+        <Contact /> 
+         <Footer/> 
+        {/* <Strange/> */}
       </div>
     </>
   );
